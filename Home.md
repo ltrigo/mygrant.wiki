@@ -9,5 +9,5 @@
 
 
 ## Sprints
-* [Sprint 1]()
-* [Sprint 2]()
+* [Sprint 0](https://github.com/cubicon-feup/mygrant/wiki/Sprint-0)
+* [Sprint 1](https://github.com/cubicon-feup/mygrant/wiki/Sprint-1)
