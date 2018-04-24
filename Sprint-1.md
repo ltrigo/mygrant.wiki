@@ -27,35 +27,43 @@ Creating the basic/core functionality for the application, including the creatio
 # Sprint Backlog
 | User Story        | Weight           | Status  |
 | ------------- |:-------------:| -----:|
-| As a User,..      | 8 | 0% |
-| As a User,..      | 8 | 0% |
-| As a User,..      | 8 | 0% |
-
+| As a Guest I want to be able to Create an Account so that I can request and provide services. | 1 | 0% |
+| As a Guest I want to Login so that I can authenticate myself as a User, and be able to access my main page. | 8 | 0% |
+| As an Authenticated User I want to Logout in order to exit my account. | 1 | 0% |
+| As a User I want to Create a Service, so that i'm redirected to its page, and a link is shown in search and on my personal page. | 8 | 0% |
+| As a User, I want to Create a Service Request, so that it appears on my profile, and a Service Provider can search it. | 8 | 0% |
+| As a User I want to Create a Crowdfunding Project, so that I'm redirected to its page, and a link is shown in search and on my personal page. | 8 | 0% |
+| As a Project Pledger I want to be able to Donate Mygrants to a Specific Project, so that I can contribute to the community. | 5 | 0% |
 
 # Sprint Review
+We were able to implement creation and authentication for the users.
+We also created the API for the services and the crowdfunding projects, and it's ready to be used on the frontend side.
+Unfortunatly, since we currently don't have mockups, we didn't advanced a lot in terms of frontend, so the services and crowdfunding projects pages are very simplistic.
 
 Review of the sprint, what was accomplished, what was not and why..
 
 # Sprint Retrospective
 
 ## Start
-- Things the team needs to start doing, either technical or with each other. Example start using pull requests or start doing weekly briefings
+- We should start doing a briefing every weekend.
 
 ## Stop
-- This the team needs to stop doing
+- Some members only started doing this sprint's work near its end, which can't be allowed.
 
 ## Continue
-- Things that are going well
+- Pull requests are going great.
 
 
 # Sprint Increment
 | User Story        | Weight           | Status  |
 | ------------- |:-------------:| -----:|
-| As a User,..      | 8 | 100% |
-| As a User,..      | 8 | 80% |
-| As a User,..      | 8 | 20% |
-
+| As a Guest I want to be able to Create an Account so that I can request and provide services. | 1 | 100% |
+| As a Guest I want to Login so that I can authenticate myself as a User, and be able to access my main page. | 8 | 80% |
+| As an Authenticated User I want to Logout in order to exit my account. | 1 | 0% |
+| As a User I want to Create a Service, so that i'm redirected to its page, and a link is shown in search and on my personal page. | 8 | 60% |
+| As a User, I want to Create a Service Request, so that it appears on my profile, and a Service Provider can search it. | 8 | 50% |
+| As a User I want to Create a Crowdfunding Project, so that I'm redirected to its page, and a link is shown in search and on my personal page. | 8 | 60% |
+| As a Project Pledger I want to be able to Donate Mygrants to a Specific Project, so that I can contribute to the community. | 5 | 50% |
 
 # Release
-
-Link to github release if there was any.
+There was no release in this sprint.
