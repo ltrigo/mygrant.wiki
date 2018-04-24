@@ -13,13 +13,16 @@
 - Rúben Marques
 
 # Sprint Goal
-- [Create an Account](https://www.pivotaltracker.com/story/show/156203211)
-- [Login](https://www.pivotaltracker.com/story/show/156203397)
-- []()
-- []()
+Creating the basic/core functionality for the application, including the creation of a service and a crowdfunding project.
 
 # Sprint Planning
-
+- [Create an Account](https://www.pivotaltracker.com/story/show/156203211)
+- [Login](https://www.pivotaltracker.com/story/show/156203397)
+- [Logout](https://www.pivotaltracker.com/story/show/156203625)
+- [Create a Service](https://www.pivotaltracker.com/story/show/156203625)
+- [Create a Service Request](https://www.pivotaltracker.com/story/show/156206064)
+- [Create a Crowdfunding Project](https://www.pivotaltracker.com/story/show/156210272)
+- [Donate Mygrants to a specific project](https://www.pivotaltracker.com/story/show/156210310)
 
 # Sprint Backlog
 | User Story        | Weight           | Status  |
